@@ -3,32 +3,16 @@
 Source code and screenshots for Windhawk mods featured by **FlectByte**.
 
 ## Mod Index
-
-1. [Alt+Tab Flip 3D](#alttab-flip-3d)
-2. [Charging Animation](#charging-animation)
-3. [Classic Context Menu on Windows 11](#classic-context-menu-on-windows-11)
-4. [GPU-Accelerated Explorer.exe List and Grid Views](#gpu-accelerated-explorerexe-list-and-grid-views)
-5. [Lock Screen Clock Styler](#lock-screen-clock-styler)
-6. [Native Windows Screen Recorder](#native-windows-screen-recorder)
-7. [Ookla Speed Test for Network Menu](#ookla-speed-test-for-network-menu)
-8. [Siri Plus Launchpad](#siri-plus-launchpad)
-9. [Start Button Replacer](#start-button-replacer)
-10. [Taskbar Auto-Hide Instant Show](#taskbar-auto-hide-instant-show)
-11. [Taskbar Auto-Hide Speed](#taskbar-auto-hide-speed)
-12. [Taskbar Auto-Hide When Maximized](#taskbar-auto-hide-when-maximized)
-13. [Taskbar Dock Animation](#taskbar-dock-animation)
-14. [Taskbar Height and Icon Size](#taskbar-height-and-icon-size)
-15. [Taskbar Tray Auto-Hide](#taskbar-tray-auto-hide)
-16. [Taskbar Tray System Icon Tweaks](#taskbar-tray-system-icon-tweaks)
-17. [Taskbar Volume Control](#taskbar-volume-control)
-18. [Win32 Modernizer](#win32-modernizer)
-19. [Windows 11 Control Center Buttons](#windows-11-control-center-buttons)
-20. [Windows 11 Taskbar Styler](#windows-11-taskbar-styler)
-
+| Mod 1–5 | Mod 6–10 | Mod 11–15 | Mod 16–20 |
+|---|---|---|---|
+| 1. [Alt+Tab Flip 3D](#alttab-flip-3d) | 2. [Charging Animation](#charging-animation) | 3. [Classic Context Menu on Windows 11](#classic-context-menu-on-windows-11) | 4. [GPU-Accelerated Explorer.exe List and Grid Views](#gpu-accelerated-explorerexe-list-and-grid-views) |
+| 5. [Lock Screen Clock Styler](#lock-screen-clock-styler) | 6. [Native Windows Screen Recorder](#native-windows-screen-recorder) | 7. [Ookla Speed Test for Network Menu](#ookla-speed-test-for-network-menu) | 8. [Siri Plus Launchpad](#siri-plus-launchpad) |
+| 9. [Start Button Replacer](#start-button-replacer) | 10. [Taskbar Auto-Hide Instant Show](#taskbar-auto-hide-instant-show) | 11. [Taskbar Auto-Hide Speed](#taskbar-auto-hide-speed) | 12. [Taskbar Auto-Hide When Maximized](#taskbar-auto-hide-when-maximized) |
+| 13. [Taskbar Dock Animation](#taskbar-dock-animation) | 14. [Taskbar Height and Icon Size](#taskbar-height-and-icon-size) | 15. [Taskbar Tray Auto-Hide](#taskbar-tray-auto-hide) | 16. [Taskbar Tray System Icon Tweaks](#taskbar-tray-system-icon-tweaks) |
+| 17. [Taskbar Volume Control](#taskbar-volume-control) | 18. [Win32 Modernizer](#win32-modernizer) | 19. [Windows 11 Control Center Buttons](#windows-11-control-center-buttons) | 20. [Windows 11 Taskbar Styler](#windows-11-taskbar-styler) |
 ---
 
-## 1. Alt+Tab Flip 3D
-
+## 1. [Alt+Tab Flip 3D](https://windhawk.net/mods/alt-tab-flip-3d)
 ![Alt+Tab Flip 3D screenshot](screenshots/alt-tab-flip-3d.webp)
 
 <details>
@@ -79,8 +63,7 @@ excludedApps:
 
 ---
 
-## 2. Charging Animation
-
+## 2. [Charging Animation](https://windhawk.net/mods/charging-animation)
 ![Charging Animation screenshot](screenshots/charging-animation.webp)
 
 <details>
@@ -123,14 +106,12 @@ QuietMode: 1
 
 ---
 
-## 3. Classic Context Menu on Windows 11
-
+## 3. [Classic Context Menu on Windows 11](https://windhawk.net/mods/explorer-context-menu-classic)
 _No code changes for this mod._
 
 ---
 
-## 4. GPU-Accelerated Explorer.exe List and Grid Views
-
+## 4. [GPU-Accelerated Explorer.exe List and Grid Views](https://windhawk.net/mods/gpu-accelerated-explorer-view)
 ![GPU-Accelerated Explorer.exe List and Grid Views showcase](screenshots/gpu-accelerated-explorer-list-grid.gif)
 
 <details>
@@ -184,8 +165,7 @@ enableLogging: 0
 </details>
 ---
 
-## 5. Lock Screen Clock Styler
-
+## 5. [Lock Screen Clock Styler](https://windhawk.net/mods/lock-screen-clock-styler)
 ![Lock Screen Clock Styler screenshot](screenshots/lock-screen-clock-styler.webp)
 
 <!-- Screenshot not supplied yet. Add it under screenshots/ when provided. -->
@@ -243,24 +223,21 @@ cyberpunkSettings:
 
 ---
 
-## 6. Native Windows Screen Recorder
-
+## 6. [Native Windows Screen Recorder](https://windhawk.net/mods/native-screen-recorder)
 ![Native Windows Screen Recorder screenshot](screenshots/native-windows-screen-recorder.webp)
 
 _No code changes for this mod._
 
 ---
 
-## 7. Ookla Speed Test for Network Menu
-
+## 7. [Ookla Speed Test for Network Menu](https://windhawk.net/mods/system-tray-network-speedtest)
 ![Ookla Speed Test for Network Menu screenshot](screenshots/ookla-speed-test-network-menu.webp)
 
 _No code changes for this mod._
 
 ---
 
-## 8. Siri Plus Launchpad
-
+## 8. [Siri Plus Launchpad](https://windhawk.net/mods/siri-plus-launchpad)
 ![Siri Plus Launchpad screenshot](screenshots/siri-plus-launchpad.webp)
 
 <details>
@@ -407,8 +384,7 @@ phone:
 
 ---
 
-## 9. Start Button Replacer
-
+## 9. [Start Button Replacer](https://windhawk.net/mods/start-button-replacer)
 ![Start Button Replacer preview](screenshots/start-button-replacer.gif)
 
 
@@ -462,8 +438,7 @@ showImageLoadFailureWarnings: 1
 
 ---
 
-## 10. Taskbar Auto-Hide Instant Show
-
+## 10. [Taskbar Auto-Hide Instant Show](https://windhawk.net/mods/taskbar-autohide-instant-show)
 ![Taskbar Auto-Hide Instant Show preview](screenshots/taskbar-auto-hide-instant-show.gif)
 
 <details>
@@ -486,8 +461,7 @@ edgeDetection: 0
 
 ---
 
-## 11. Taskbar Auto-Hide Speed
-
+## 11. [Taskbar Auto-Hide Speed](https://windhawk.net/mods/taskbar-auto-hide-speed)
 ![Taskbar Auto-Hide Speed preview](screenshots/taskbar-auto-hide-speed.gif)
 
 <details>
@@ -509,16 +483,14 @@ oldTaskbarOnWin11: 0
 
 ---
 
-## 12. Taskbar Auto-Hide When Maximized
-
+## 12. [Taskbar Auto-Hide When Maximized](https://windhawk.net/mods/taskbar-auto-hide-when-maximized)
 ![Taskbar Auto-Hide When Maximized preview](screenshots/taskbar-auto-hide-when-maximized.gif)
 
 _No code changes for this mod._
 
 ---
 
-## 13. Taskbar Dock Animation
-
+## 13. [Taskbar Dock Animation](https://windhawk.net/mods/taskbar-dock-animation)
 ![Taskbar Dock Animation preview](screenshots/taskbar-dock-animation.gif)
 
 <details>
@@ -543,8 +515,7 @@ DisableBounce: 0
 
 ---
 
-## 14. Taskbar Height and Icon Size
-
+## 14. [Taskbar Height and Icon Size](https://windhawk.net/mods/taskbar-icon-size)
 ![Taskbar Height and Icon Size comparison](screenshots/taskbar-height-icon-size.webp)
 
 <details>
@@ -564,16 +535,14 @@ TaskbarButtonWidthSmall: 45
 
 ---
 
-## 15. Taskbar Tray Auto-Hide
-
+## 15. [Taskbar Tray Auto-Hide](https://windhawk.net/mods/taskbar-tray-show-on-hover)
 ![Taskbar Tray Auto-Hide preview](screenshots/taskbar-tray-auto-hide.gif)
 
 _No code changes for this mod._
 
 ---
 
-## 16. Taskbar Tray System Icon Tweaks
-
+## 16. [Taskbar Tray System Icon Tweaks](https://windhawk.net/mods/taskbar-tray-system-icon-tweaks)
 ![Taskbar Tray System Icon Tweaks preview](screenshots/taskbar-tray-system-icon-tweaks.gif)
 
 <details>
@@ -598,16 +567,14 @@ showDesktopButtonWidth: 12
 
 ---
 
-## 17. Taskbar Volume Control
-
+## 17. [Taskbar Volume Control](https://windhawk.net/mods/taskbar-volume-control)
 ![Taskbar Volume Control preview](screenshots/taskbar-volume-control.gif)
 
 _No code changes for this mod._
 
 ---
 
-## 18. Win32 Modernizer
-
+## 18. [Win32 Modernizer](https://windhawk.net/mods/win32-ui-modernizer)
 ### File Explorer
 
 | Light mode | Dark mode |
@@ -690,8 +657,7 @@ DarkModeExcludeList:
 
 ---
 
-## 19. Windows 11 Control Center Buttons
-
+## 19. [Windows 11 Control Center Buttons](https://windhawk.net/mods/windows-11-control-center-buttons)
 ### Before
 
 ![Windows 11 Control Center before](screenshots/windows-11-control-center-before.webp)
@@ -704,8 +670,7 @@ _No code changes for this mod._
 
 ---
 
-## 20. Windows 11 Taskbar Styler
-
+## 20. [Windows 11 Taskbar Styler](https://windhawk.net/mods/windows-11-taskbar-styler)
 ![Windows 11 Taskbar Styler preview](screenshots/windows-11-taskbar-styler-preview.gif)
 
 [Open the full video recording](videos/windows-11-taskbar-styler.mp4)
